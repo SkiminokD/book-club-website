@@ -1,3 +1,11 @@
+---
+id: SAY-2
+type: business-req
+status: approved
+updated: 2026-12-17
+source: yougile:SAY-2
+---
+
 # Бизнес-требования: Каталог книг (SAY-2)
 
 **Проект:** Сайт книжного клуба (SAY)  
